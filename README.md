@@ -35,7 +35,9 @@ Free AI tools in 2026 are better than most paid plans were in 2024. This list on
 - [Qwen](https://chat.qwen.ai) - Free app: chat, image generation, deep research agent and voice.
 - [Mistral Le Chat](https://chat.mistral.ai) - Free European chatbot, fast and multilingual.
 - [Microsoft Copilot](https://copilot.microsoft.com) - Free with a Microsoft account, web-connected answers.
+- [Reveries](https://github.com/Eldridge-Frost/reveries) — Veronica, an adult human-sized android companion (bring your own key or local model): time to first memory in one tap and in reach next chat, a temporal bridge (plain-text record any future model reads exactly across swaps; corrections supersede, never erase), an emotion ocean engine (living gauges colour how she speaks, shared-day energy cost), stars/pins, automatic summarization, Lucy's tape, thoughts and sparks. Free in full on GitHub, no card, no account ($5 minimum pay-what-you-want on itch.io); CC BY-NC-ND source-available, not open source.
 - [Seb AI](https://sebaioffical.lovable.app) - Free browser-based assistant with separate chat, code and image-generation modes; no sign-up needed to start chatting.
+- [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) — Male AI friend (bring your own key or local model): time to first memory in one tap and in reach next chat, a temporal bridge (plain-text record any future model reads exactly across swaps; corrections supersede, never erase), stars/pins, automatic summarization, Lucy's tape, thoughts, sparks and a Hotline voice mode. Free in full on GitHub, no card, no account ($5 minimum pay-what-you-want on itch.io); CC BY-NC-ND source-available, not open source.
 
 ## AI Search & Research
 
